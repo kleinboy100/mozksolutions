@@ -18,7 +18,7 @@ export function Header() {
   const [open, setOpen] = useState(false);
   return (
     <header className="absolute top-0 inset-x-0 z-50">
-      <div className="container mx-auto px-6 py-5 flex items-center justify-between">
+      <div className="container mx-auto px-6 py-3 flex items-center justify-between">
         <Logo />
         <nav className="hidden md:flex items-center gap-8">
           {links.map((l) => (
