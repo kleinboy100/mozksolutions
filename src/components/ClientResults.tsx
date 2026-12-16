@@ -11,7 +11,7 @@ const results = [
 
 export function ClientResults() {
   return (
-    <section className="py-20 border-y border-border bg-card">
+    <section className="py-20 border-y border-border bg-secondary">
       <div className="container mx-auto px-6">
         <div className="max-w-3xl">
           <span className="text-xs uppercase tracking-widest text-primary">Proven results · Our track record</span>

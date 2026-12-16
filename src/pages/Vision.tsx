@@ -65,7 +65,7 @@ function Vision() {
         </div>
       </section>
 
-      <section className="py-20 bg-[var(--navy-deep)]">
+      <section className="brand-dark py-20 bg-brand-deep">
         <div className="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
           <img
             src={leadership}
@@ -121,7 +121,7 @@ function Vision() {
         </div>
       </section>
 
-      <section className="py-20 bg-[var(--navy-deep)]">
+      <section className="brand-dark py-20 bg-brand-deep">
         <div className="container mx-auto px-6">
           <div className="text-center max-w-3xl mx-auto">
             <span className="text-xs uppercase tracking-[0.3em] text-primary">Core competencies</span>
@@ -180,7 +180,7 @@ function Vision() {
         </div>
       </section>
 
-      <section className="py-20 bg-[var(--navy-deep)]">
+      <section className="brand-dark py-20 bg-brand-deep">
         <div className="container mx-auto px-6 text-center max-w-3xl">
           <span className="text-xs uppercase tracking-[0.3em] text-primary">Innovation unit</span>
           <h2 className="mt-4 text-4xl font-bold text-foreground">

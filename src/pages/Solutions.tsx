@@ -4,6 +4,7 @@ import { Helmet } from "react-helmet-async";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { PageBanner } from "@/components/PageBanner";
+import { DeliveryProcess } from "@/components/DeliveryProcess";
 import { BrainCircuit, Bot, Boxes, Store, Database, BarChart3, Check } from "lucide-react";
 
 
@@ -104,7 +105,9 @@ function Solutions() {
         </div>
       </section>
 
-      <section className="py-20 bg-[var(--navy-deep)]">
+      <DeliveryProcess />
+
+      <section className="brand-dark py-20 bg-brand-deep">
         <div className="container mx-auto px-6 text-center max-w-2xl">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground">Capability Backed by Delivered Results</h2>
           <p className="mt-4 text-muted-foreground">

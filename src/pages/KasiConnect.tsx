@@ -117,7 +117,7 @@ function KasiConnect() {
       <Header />
 
       {/* Hero */}
-      <section className="relative min-h-[92vh] flex items-center overflow-hidden">
+      <section className="brand-dark relative min-h-[92vh] flex items-center overflow-hidden">
         <img
           src={heroImg}
           alt="Township fast-food vendor with overlaid demand forecast charts"
@@ -188,7 +188,7 @@ function KasiConnect() {
       </section>
 
       {/* Features */}
-      <section className="py-24 bg-[var(--navy-deep)]">
+      <section className="brand-dark py-24 bg-brand-deep">
         <div className="container mx-auto px-6">
           <div className="text-center max-w-2xl mx-auto mb-16">
             <span className="text-xs uppercase tracking-[0.3em] text-primary">What's inside</span>
@@ -237,7 +237,7 @@ function KasiConnect() {
       </section>
 
       {/* Delivered outcomes */}
-      <section className="py-24 bg-[var(--navy-deep)]">
+      <section className="brand-dark py-24 bg-brand-deep">
         <div className="container mx-auto px-6">
           <div className="text-center max-w-2xl mx-auto mb-16">
             <span className="text-xs uppercase tracking-[0.3em] text-primary">Delivered for our clients</span>
@@ -297,7 +297,7 @@ function KasiConnect() {
       </section>
 
       {/* CTA */}
-      <section className="py-24 bg-[var(--navy-deep)]">
+      <section className="brand-dark py-24 bg-brand-deep">
         <div className="container mx-auto px-6 text-center max-w-3xl">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground">
             Bring proven expertise to your restaurant.

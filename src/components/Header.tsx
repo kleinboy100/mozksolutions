@@ -17,7 +17,7 @@ const links = [
 export function Header() {
   const [open, setOpen] = useState(false);
   return (
-    <header className="absolute top-0 inset-x-0 z-50">
+    <header className="relative z-50 border-b border-border bg-background">
       <div className="container mx-auto px-6 py-3 flex items-center justify-between">
         <Logo />
         <nav className="hidden md:flex items-center gap-8">

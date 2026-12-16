@@ -2,7 +2,7 @@ import banner from "@/assets/page-banner.jpg";
 
 export function PageBanner({ title, subtitle }: { title: string; subtitle?: string }) {
   return (
-    <section className="relative pt-32 pb-20 overflow-hidden">
+    <section className="brand-dark relative overflow-hidden pt-24 pb-16 md:pt-28 md:pb-20">
       <img
         src={banner}
         alt=""

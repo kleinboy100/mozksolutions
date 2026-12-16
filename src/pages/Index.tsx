@@ -6,6 +6,7 @@ import kasiHero from "@/assets/kasiconnect-hero.jpg";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { ClientResults } from "@/components/ClientResults";
+import { DeliveryProcess } from "@/components/DeliveryProcess";
 import { Bot, Boxes, BrainCircuit, Store, Database, BarChart3, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { WHATSAPP_URL } from "@/lib/contact";
@@ -82,7 +83,7 @@ function Index() {
       <Header />
 
       {/* Hero */}
-      <section className="relative min-h-[88vh] flex items-center overflow-hidden">
+      <section className="brand-dark relative min-h-[88vh] flex items-center overflow-hidden">
         <img
           src={banner}
           alt="Modern glass architecture"
@@ -172,7 +173,7 @@ function Index() {
       </section>
 
       {/* Services */}
-      <section className="py-24 bg-[var(--navy-deep)]">
+      <section className="brand-dark py-24 bg-brand-deep">
         <div className="container mx-auto px-6">
           <div className="text-center max-w-2xl mx-auto mb-16">
             <span className="text-xs uppercase tracking-[0.3em] text-primary">What we do</span>
@@ -222,6 +223,8 @@ function Index() {
         </div>
       </section>
 
+      <DeliveryProcess />
+
       {/* KasiConnect feature */}
       <section className="py-24">
         <div className="container mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
@@ -259,7 +262,7 @@ function Index() {
       </section>
 
       {/* CTA */}
-      <section className="py-24 relative overflow-hidden">
+      <section className="brand-dark py-24 relative overflow-hidden">
         <img src={heroBg} alt="" className="absolute inset-0 w-full h-full object-cover opacity-30" loading="lazy" />
         <div className="absolute inset-0 bg-gradient-overlay" />
         <div className="container relative mx-auto px-6 text-center max-w-3xl">

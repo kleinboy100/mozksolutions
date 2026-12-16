@@ -6,7 +6,7 @@ import { WHATSAPP_URL } from "@/lib/contact";
 
 export function Footer() {
   return (
-    <footer className="border-t border-border bg-[var(--navy-deep)]">
+    <footer className="border-t border-border bg-background">
       <div className="container mx-auto px-6 py-12 grid md:grid-cols-3 gap-8">
         <div>
           <Logo />
