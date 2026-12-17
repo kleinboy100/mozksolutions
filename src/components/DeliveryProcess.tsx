@@ -50,7 +50,7 @@ const steps = [
 export function DeliveryProcess() {
   return (
     <section className="py-20 md:py-24">
-      <div className="container mx-auto px-6">
+      <div className="container mx-auto px-6 pr-14 sm:pr-6">
         <div className="grid gap-8 border-b border-border pb-8 md:grid-cols-2 md:items-end">
           <div>
             <span className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
